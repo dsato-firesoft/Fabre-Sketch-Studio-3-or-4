@@ -1,0 +1,6 @@
+{
+  "name": "Project ZIP Importer",
+  "description": "Minimal utility to upload and extract project ZIP archives directly into the workspace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
